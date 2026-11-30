@@ -1,0 +1,67 @@
+rank,skill,count,four_week_avg,change_vs_avg,pct_change,trend,week_start
+1,artificial intelligence,293,381.2,-88.2,-23.1%,down,2026-11-30
+2,databricks,259,262.8,-3.8,-1.4%,stable,2026-11-30
+3,ai agents,46,49.2,-3.2,-6.5%,stable,2026-11-30
+4,business intelligence,41,201.5,-160.5,-79.7%,down,2026-11-30
+5,gcp,33,14.5,+18.5,127.6%,up,2026-11-30
+6,sql,24,77.5,-53.5,-69.0%,down,2026-11-30
+7,spark,24,24.8,-0.8,-3.2%,stable,2026-11-30
+8,iceberg,10,10.0,0.0,0.0%,stable,2026-11-30
+9,machine learning,9,19.5,-10.5,-53.8%,down,2026-11-30
+10,etl,9,47.8,-38.8,-81.2%,down,2026-11-30
+11,data governance,7,11.2,-4.2,-37.5%,stable,2026-11-30
+12,data pipeline,7,40.0,-33.0,-82.5%,down,2026-11-30
+13,data quality,6,36.2,-30.2,-83.4%,down,2026-11-30
+14,dbt,6,12.8,-6.8,-53.1%,down,2026-11-30
+15,aws,6,9.5,-3.5,-36.8%,stable,2026-11-30
+16,generative ai,5,6.5,-1.5,-23.1%,stable,2026-11-30
+17,llm,5,7.5,-2.5,-33.3%,stable,2026-11-30
+18,postgresql,4,4.2,-0.2,-4.8%,stable,2026-11-30
+19,snowflake,4,17.8,-13.8,-77.5%,down,2026-11-30
+20,sigma,4,5.5,-1.5,-27.3%,stable,2026-11-30
+21,requirements gathering,4,15.8,-11.8,-74.7%,down,2026-11-30
+22,claude,4,4.2,-0.2,-4.8%,stable,2026-11-30
+23,excel,4,15.2,-11.2,-73.7%,down,2026-11-30
+24,product analytics,3,16.5,-13.5,-81.8%,down,2026-11-30
+25,copilot,3,3.0,0.0,0.0%,stable,2026-11-30
+26,data modeling,3,25.2,-22.2,-88.1%,down,2026-11-30
+27,domo,3,3.0,0.0,0.0%,stable,2026-11-30
+28,experimentation,3,6.8,-3.8,-55.9%,stable,2026-11-30
+29,feature engineering,3,3.8,-0.8,-21.1%,stable,2026-11-30
+30,fivetran,3,4.2,-1.2,-28.6%,stable,2026-11-30
+31,marketing analytics,3,10.2,-7.2,-70.6%,down,2026-11-30
+32,oracle,3,10.8,-7.8,-72.2%,down,2026-11-30
+33,power bi,3,49.0,-46.0,-93.9%,down,2026-11-30
+34,rag,3,3.0,0.0,0.0%,stable,2026-11-30
+35,typescript,3,8.5,-5.5,-64.7%,down,2026-11-30
+36,azure,2,8.0,-6.0,-75.0%,down,2026-11-30
+37,microsoft fabric,2,4.2,-2.2,-52.4%,stable,2026-11-30
+38,attribution,2,14.8,-12.8,-86.5%,down,2026-11-30
+39,mlops,2,2.5,-0.5,-20.0%,stable,2026-11-30
+40,tableau,2,20.0,-18.0,-90.0%,down,2026-11-30
+41,forecasting,2,17.8,-15.8,-88.8%,down,2026-11-30
+42,qlik,2,2.5,-0.5,-20.0%,stable,2026-11-30
+43,kpi,2,12.5,-10.5,-84.0%,down,2026-11-30
+44,thoughtspot,2,2.0,0.0,0.0%,stable,2026-11-30
+45,master data management,2,4.0,-2.0,-50.0%,stable,2026-11-30
+46,python,1,22.2,-21.2,-95.5%,down,2026-11-30
+47,vector search,1,1.0,0.0,0.0%,stable,2026-11-30
+48,azure synapse,1,1.5,-0.5,-33.3%,stable,2026-11-30
+49,scala,1,1.2,-0.2,-16.7%,stable,2026-11-30
+50,aws glue,1,1.2,-0.2,-16.7%,stable,2026-11-30
+51,airflow,1,2.2,-1.2,-54.5%,stable,2026-11-30
+52,statistics,1,8.5,-7.5,-88.2%,down,2026-11-30
+53,gemini,1,1.0,0.0,0.0%,stable,2026-11-30
+54,flink,1,1.0,0.0,0.0%,stable,2026-11-30
+55,gpt,1,1.0,0.0,0.0%,stable,2026-11-30
+56,fine tuning,1,1.0,0.0,0.0%,stable,2026-11-30
+57,hex,1,1.2,-0.2,-16.7%,stable,2026-11-30
+58,kafka,1,1.2,-0.2,-16.7%,stable,2026-11-30
+59,kubernetes,1,1.2,-0.2,-16.7%,stable,2026-11-30
+60,delta lake,1,1.2,-0.2,-16.7%,stable,2026-11-30
+61,dax,1,2.8,-1.8,-64.3%,stable,2026-11-30
+62,superset,1,n/a,n/a,n/a,new,2026-11-30
+63,clustering,1,1.0,0.0,0.0%,stable,2026-11-30
+64,predictive modeling,1,2.0,-1.0,-50.0%,stable,2026-11-30
+65,bigquery,1,3.8,-2.8,-73.7%,stable,2026-11-30
+66,pyspark,1,1.5,-0.5,-33.3%,stable,2026-11-30
