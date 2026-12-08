@@ -1,0 +1,84 @@
+rank,skill,count,four_week_avg,change_vs_avg,pct_change,trend,week_start
+1,artificial intelligence,457,364.0,+93.0,25.5%,up,2026-12-08
+2,databricks,264,262.5,+1.5,0.6%,stable,2026-12-08
+3,business intelligence,252,172.0,+80.0,46.5%,up,2026-12-08
+4,ai agents,103,49.8,+53.2,106.8%,up,2026-12-08
+5,power bi,69,44.2,+24.8,56.1%,up,2026-12-08
+6,tableau,52,18.0,+34.0,188.9%,up,2026-12-08
+7,sql,51,71.0,-20.0,-28.2%,down,2026-12-08
+8,oracle,42,10.8,+31.2,288.9%,up,2026-12-08
+9,spark,25,24.8,+0.2,0.8%,stable,2026-12-08
+10,data pipeline,22,28.0,-6.0,-21.4%,down,2026-12-08
+11,data quality,17,22.2,-5.2,-23.4%,down,2026-12-08
+12,python,16,20.5,-4.5,-22.0%,stable,2026-12-08
+13,etl,15,36.5,-21.5,-58.9%,down,2026-12-08
+14,requirements gathering,13,14.8,-1.8,-12.2%,stable,2026-12-08
+15,excel,13,15.0,-2.0,-13.3%,stable,2026-12-08
+16,dbt,12,12.5,-0.5,-4.0%,stable,2026-12-08
+17,data governance,11,10.5,+0.5,4.8%,stable,2026-12-08
+18,aws,10,9.2,+0.8,8.7%,stable,2026-12-08
+19,data modeling,10,25.0,-15.0,-60.0%,down,2026-12-08
+20,iceberg,10,10.0,0.0,0.0%,stable,2026-12-08
+21,machine learning,10,17.5,-7.5,-42.9%,down,2026-12-08
+22,generative ai,10,6.5,+3.5,53.8%,stable,2026-12-08
+23,forecasting,9,17.0,-8.0,-47.1%,down,2026-12-08
+24,azure,9,7.5,+1.5,20.0%,stable,2026-12-08
+25,snowflake,8,16.8,-8.8,-52.4%,down,2026-12-08
+26,experimentation,8,6.5,+1.5,23.1%,stable,2026-12-08
+27,microsoft fabric,7,4.0,+3.0,75.0%,stable,2026-12-08
+28,product analytics,6,16.8,-10.8,-64.3%,down,2026-12-08
+29,llm,6,5.8,+0.2,3.4%,stable,2026-12-08
+30,dashboarding,5,12.7,-7.7,-60.6%,down,2026-12-08
+31,qlik,5,2.5,+2.5,100.0%,stable,2026-12-08
+32,claude,4,4.2,-0.2,-4.8%,stable,2026-12-08
+33,statistics,4,7.0,-3.0,-42.9%,stable,2026-12-08
+34,gcp,4,22.2,-18.2,-82.0%,down,2026-12-08
+35,copilot,4,3.0,+1.0,33.3%,stable,2026-12-08
+36,postgresql,4,4.2,-0.2,-4.8%,stable,2026-12-08
+37,sigma,4,5.0,-1.0,-20.0%,stable,2026-12-08
+38,feature engineering,3,3.8,-0.8,-21.1%,stable,2026-12-08
+39,azure data factory,3,1.0,+2.0,200.0%,stable,2026-12-08
+40,azure synapse,3,1.5,+1.5,100.0%,stable,2026-12-08
+41,domo,3,3.0,0.0,0.0%,stable,2026-12-08
+42,fivetran,3,4.0,-1.0,-25.0%,stable,2026-12-08
+43,kpi,3,10.5,-7.5,-71.4%,down,2026-12-08
+44,marketing analytics,3,10.5,-7.5,-71.4%,down,2026-12-08
+45,rag,3,3.0,0.0,0.0%,stable,2026-12-08
+46,sas,3,5.0,-2.0,-40.0%,stable,2026-12-08
+47,master data management,2,2.8,-0.8,-28.6%,stable,2026-12-08
+48,elt,2,22.3,-20.3,-91.0%,down,2026-12-08
+49,airflow,2,2.2,-0.2,-9.1%,stable,2026-12-08
+50,mlops,2,2.5,-0.5,-20.0%,stable,2026-12-08
+51,delta lake,2,1.2,+0.8,66.7%,stable,2026-12-08
+52,classification,2,5.3,-3.3,-62.3%,stable,2026-12-08
+53,bigquery,2,3.8,-1.8,-47.4%,stable,2026-12-08
+54,pyspark,2,1.5,+0.5,33.3%,stable,2026-12-08
+55,dax,2,2.8,-0.8,-28.6%,stable,2026-12-08
+56,looker,2,2.3,-0.3,-13.0%,stable,2026-12-08
+57,git,2,1.0,+1.0,100.0%,stable,2026-12-08
+58,typescript,2,8.8,-6.8,-77.3%,down,2026-12-08
+59,thoughtspot,2,2.0,0.0,0.0%,stable,2026-12-08
+60,regression,1,1.5,-0.5,-33.3%,stable,2026-12-08
+61,dagster,1,2.5,-1.5,-60.0%,stable,2026-12-08
+62,vector search,1,1.0,0.0,0.0%,stable,2026-12-08
+63,scala,1,1.2,-0.2,-16.7%,stable,2026-12-08
+64,clustering,1,1.0,0.0,0.0%,stable,2026-12-08
+65,aws glue,1,1.2,-0.2,-16.7%,stable,2026-12-08
+66,attribution,1,15.0,-14.0,-93.3%,down,2026-12-08
+67,hex,1,1.2,-0.2,-16.7%,stable,2026-12-08
+68,gpt,1,1.0,0.0,0.0%,stable,2026-12-08
+69,incrementality,1,2.5,-1.5,-60.0%,stable,2026-12-08
+70,kafka,1,1.2,-0.2,-16.7%,stable,2026-12-08
+71,jira,1,1.0,0.0,0.0%,stable,2026-12-08
+72,kubernetes,1,1.2,-0.2,-16.7%,stable,2026-12-08
+73,github,1,1.5,-0.5,-33.3%,stable,2026-12-08
+74,gemini,1,1.0,0.0,0.0%,stable,2026-12-08
+75,numpy,1,1.0,0.0,0.0%,stable,2026-12-08
+76,flink,1,1.0,0.0,0.0%,stable,2026-12-08
+77,pandas,1,1.0,0.0,0.0%,stable,2026-12-08
+78,fine tuning,1,1.0,0.0,0.0%,stable,2026-12-08
+79,power query,1,2.0,-1.0,-50.0%,stable,2026-12-08
+80,predictive modeling,1,1.5,-0.5,-33.3%,stable,2026-12-08
+81,data storytelling,1,3.0,-2.0,-66.7%,stable,2026-12-08
+82,r,1,n/a,n/a,n/a,new,2026-12-08
+83,redshift,1,1.0,0.0,0.0%,stable,2026-12-08
